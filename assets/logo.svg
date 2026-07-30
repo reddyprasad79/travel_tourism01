@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 180" role="img" aria-labelledby="logoTitle">
+  <title id="logoTitle">Stackly</title>
+  <defs>
+    <linearGradient id="ribbonMint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A4F4D1"/>
+      <stop offset="1" stop-color="#20B5C7"/>
+    </linearGradient>
+    <linearGradient id="ribbonBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1D88C7"/>
+      <stop offset="1" stop-color="#173D6C"/>
+    </linearGradient>
+    <linearGradient id="wordmark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5C9FD0"/>
+      <stop offset="0.55" stop-color="#2D6EAA"/>
+      <stop offset="1" stop-color="#173E70"/>
+    </linearGradient>
+  </defs>
+  <!-- Compact flowing S mark, matched to the supplied reference proportion. -->
+  <path d="M76 7C99 30 100 51 87 70 72 92 43 101 31 119c-10 15-5 34 12 50-29-14-42-36-35-57 9-28 43-38 57-62 10-17 13-30 11-43z" fill="url(#ribbonMint)"/>
+  <path d="M13 151c-7-25 9-42 34-54 20-10 39-18 46-32 5-10 2-19-8-27 25 10 36 29 28 49-10 25-42 31-58 51-11 14-8 29 5 43-26-7-42-17-47-30z" fill="url(#ribbonBlue)"/>
+  <path d="M28 121c16-19 42-26 57-43 9-10 12-23 8-36" fill="none" stroke="#D4FFF2" stroke-width="5" stroke-linecap="round" opacity=".75"/>
+  <path d="M17 153c7-18 26-29 47-39 22-11 37-23 42-40" fill="none" stroke="#4DB9E4" stroke-width="4" stroke-linecap="round" opacity=".72"/>
+  <!-- Horizontal wordmark -->
+  <text x="132" y="120" fill="url(#wordmark)" stroke="#0C315D" stroke-width="2" paint-order="stroke" font-family="Arial Black, Arial, sans-serif" font-size="86" font-weight="900" letter-spacing="-4">STACKLY</text>
+  <path d="M142 54h428" stroke="#A9D2ED" stroke-width="2" opacity=".65"/>
+</svg>
